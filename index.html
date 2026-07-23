@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>e-commerce store</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    
+    <!-----------------NAVBAR--------------->
+    <nav class="navbar">
+        <div class="container">
+
+             <!-----------LOGO--------->
+
+             <div class="logo">
+                <a href="index.html">Medral</a>
+             </div>
+
+             <!----------NAVIGATION LINKS------->
+
+             <ul class="nav-links">
+
+                <li> <a href="index.html">Home</a></li>
+                <li><a href="#products">Shop</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+             </ul>
+             <!-----RIGHT SIDE----->
+             <div class="nav-right">
+
+                <input type="text"  placeholder="search products">
+
+              <button class="login-btn" onclick="window.location.href='login.html'">
+                Login
+              </button>
+
+                <a href="cart.html" class="cart-link">
+                     🛒 Cart (<span id="cart-count">0</span>)
+
+                </a>
+             
+             </div>
+        </div>
+    </nav>
+
+    <!-- ================= HERO SECTION ================= -->
+
+    <section class="hero">
+        <div class="container hero-container">
+
+            <!---LEFT CONTENT-->
+
+            <div class="hero-content">
+
+                <h1>Premium Health Supplements</h1>
+
+                <p>
+                    Discover high-quality proteins, vitamins,
+                and fitness supplements for a healthier lifestyle.
+                </p>
+
+                <button class="hero-btn" onclick= "window.location.href='#products'">
+                    Shop Now
+                </button>
+            </div>
+
+
+            <!---RIGHT IMAGE---->
+
+            <div class="hero-image">
+
+                <img src="/img/hero.jpg" alt="Health Supplements">
+            </div>
+        </div>
+    </section>
+    
+    <!-- ==========================
+      CATEGORY SECTION
+========================== -->
+
+<section class="categories" id="categories">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            Shop By Category
+        </h2>
+
+        <div class="category-grid">
+
+            <!-- Card 1 -->
+
+            <div class="category-card">
+
+                <img  class="img" src="img/protein.png"
+                     alt="Protein">
+
+                <h3>Protein</h3>
+
+            </div>
+
+            <!-- Card 2 -->
+
+            <div class="category-card">
+
+                <img  class="img" src="img/creatine.png"
+                     alt="Creatine">
+
+                <h3>Creatine</h3>
+
+            </div>
+
+            <!-- Card 3 -->
+
+            <div class="category-card">
+
+                <img  class="img" src="img/vitamins.png"
+                     alt="Vitamins">
+
+                <h3>Vitamins</h3>
+
+            </div>
+
+            <!-- Card 4 -->
+
+            <div class="category-card">
+
+                <img  class="img" src="img/mass.png"
+                     alt="Mass Gainer">
+
+                <h3>Mass Gainer</h3>
+
+            </div>
+
+            <!-- Card 5 -->
+
+            <div class="category-card">
+
+                <img  class="img" src="img/accessories.png"
+                     alt="Accessories">
+
+                <h3>Accessories</h3>
+
+            </div>
+
+            <!-- Card 6 -->
+
+            <div class="category-card">
+
+                <img class="img" src="img/preworkout.png"
+                     alt="Pre Workout">
+
+                <h3>Pre Workout</h3>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================
+      FEATURED PRODUCTS
+========================== -->
+
+<section class="products" id="products">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            Featured Products
+        </h2>
+
+        <div class="product-grid">
+
+            <!-- Product Card -->
+
+            <div class="product-card">
+
+                <span class="badge">-20%</span>
+
+                <img src="img/wheyprotein.png" alt="Whey Protein">
+
+                <h3>Whey Protein</h3>
+
+                <div class="rating">
+                    ⭐⭐⭐⭐⭐
+                </div>
+
+                <p class="price">
+
+                    ₹2499
+
+                    <span>₹2999</span>
+
+                </p>
+
+                <button class="cart-btn" data-id="1">
+
+                    Add to Cart
+
+                </button>
+
+            </div>
+
+            <!-- Product Card 2 -->
+
+            <div class="product-card">
+
+                <span class="badge">-15%</span>
+
+                <img src="img/creatine1.png" alt="Creatine">
+
+                <h3>Creatine</h3>
+
+                <div class="rating">
+                    ⭐⭐⭐⭐☆
+                </div>
+
+                <p class="price">
+
+                    ₹899
+
+                    <span>₹1099</span>
+
+                </p>
+
+                <button class="cart-btn" data-id="2">
+
+                    Add to Cart
+
+                </button>
+
+            </div>
+
+            <!-- Product Card 3 -->
+
+            <div class="product-card">
+
+                <span class="badge new">New</span>
+
+                <img src="img/multivitamins.png" alt="Multivitamin">
+
+                <h3>Multivitamin</h3>
+
+                <div class="rating">
+                    ⭐⭐⭐⭐⭐
+                </div>
+
+                <p class="price">
+
+                    ₹699
+
+                </p>
+
+                <button class="cart-btn" data-id="3">
+
+                    Add to Cart
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+    <div class="container footer-container">
+
+        <div class="footer-box">
+
+            <h2>Medral</h2>
+
+            <p>
+                Premium health supplements for a healthier and stronger lifestyle.
+            </p>
+
+        </div>
+
+        <div class="footer-box">
+
+            <h3>Quick Links</h3>
+
+            <ul>
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="#products">Shop</a></li>
+
+                <li><a href="about.html">About</a></li>
+
+                <li><a href="contact.html">Contact</a></li>
+
+                <li><a href="cart.html">Cart</a></li>
+
+            </ul>
+
+        </div>
+
+        <div class="footer-box">
+
+            <h3>Contact</h3>
+
+            <p>Email : support@medral.com</p>
+
+            <p>Phone : +91 xxxxxxxxxxx</p>
+
+            <p>India</p>
+
+        </div>
+
+    </div>
+
+    <hr>
+
+    <p class="copyright">
+        © 2026 Medral. All Rights Reserved.
+    </p>
+
+</footer>
+<script src="js/app.js"></script>
+</body>
+</html>
